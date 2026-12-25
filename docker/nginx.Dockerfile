@@ -28,7 +28,7 @@ RUN npm run build
 # ==============================================================================
 # Базовый образ Nginx
 # ==============================================================================
-FROM nginx:1.29-alpine AS nginx-base
+FROM nginx:1.31.11-alpine AS nginx-base
 
 WORKDIR /var/www/laravel
 
